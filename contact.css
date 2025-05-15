@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #eef6f8;
+  }
+  
+  header {
+    background-color: #f34b4b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    text-decoration: underline;
+  }
+  
+  .contact {
+    padding: 4rem;
+    background-color: white;
+    margin: 7rem auto;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  }
+  
+  .contact h2 {
+    text-align: center;
+    color: #005d63;
+  }
+  
+  .contact-details p {
+    margin: 15px 0;
+    font-size: 1.1rem;
+  }
+  
+  footer {
+    text-align: center;
+    background-color: #034042;
+    color: white;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  

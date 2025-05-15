@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f6fcfd;
+  }
+  
+  header {
+    background-color: rgb(243, 94, 94);
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    color: #ffc107;
+  }
+  
+  .doctor-section {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .doctor-section h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+  }
+  
+  .doctor-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.3s ease;
+  }
+  
+  .doctor-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .doctor-card img {
+    width: 100%;
+    height: 35rem;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  
+  .doctor-card h3 {
+    margin: 10px 0 5px;
+    color: #075e63;
+  }
+  
+  footer {
+    background-color: #034d50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  

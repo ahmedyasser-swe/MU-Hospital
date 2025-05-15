@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f9f9;
+  }
+  
+  header {
+    background-color: #ff6464;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+  }
+  
+  nav a:hover,
+  nav a.active {
+    text-decoration: underline;
+  }
+  
+  main {
+    padding: 40px;
+  }
+  
+  .appointment-form {
+    background-color: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+  
+  .appointment-form h2 {
+    text-align: center;
+    color: #fe4a4a;
+  }
+  
+  form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+  }
+  
+  form input,
+  form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  form button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #7a0404;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background-color: #034c57;
+  }
+  
+  footer {
+    text-align: center;
+    background-color: #034c57;
+    color: white;
+    padding: 15px;
+  }
+  

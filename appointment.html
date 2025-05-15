@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Appointments - MU Hospital</title>
+  <link rel="stylesheet" href="appointments.css" />
+  <link rel="icon" href="images/MU Hospital.jpeg">
+</head>
+<body>
+  <header>
+    <h1>Masnoura Hospital</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="branches.html">Branches</a>
+      <a href="Service.html">Service</a>
+      <a href="doctors.html">Doctors</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="appointment-form">
+      <h2>Book an Appointment</h2>
+      <form>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="department">Department:</label>
+        <select id="department" name="department" required>
+          <option value="">-- Select --</option>
+          <option value="emergency">Emergency</option>
+          <option value="surgery">Surgery</option>
+          <option value="pediatrics">Pediatrics</option>
+        </select>
+
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Masnoura Hospital | All rights reserved.</p>
+  </footer>
+</body>
+</html>
